@@ -5,7 +5,7 @@ A responsive landing page for an education charity, with a stats grid and a slid
 ## Links
 
 - Code: https://github.com/ayenuberudaniel/bridge-collective
-- Live site: paste-your-vercel-link
+- Live site: https://bridge-collective-oo.vercel.app/
 
 ## Built with
 
